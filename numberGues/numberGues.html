@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guess Game</title>
+</head>
+<body>
+    <div class="guess-game">
+        <h1>Guess Game</h1>
+        <p>Enter a number (1-100)</p>
+        <input id="enterNum" type="text">
+        <button id="yourMove">Guess</button>
+        <!-- <p id="computerMove"></p> -->
+        <p id="verdict"></p>
+        
+
+    
+    </div>
+    <script>
+        const enterNum = document.getElementById('enterNum');
+        const Cmove = document.getElementById('computerMove');
+        const yourMove = document.getElementById('yourMove');
+        const verdict = document.getElementById('verdict');
+        const comptrandom = Math.floor(Math.random()*100) + 1;
+        
+        yourMove.onclick = function(){
+            const myNum = parseFloat(enterNum.value);
+            if(comptrandom == myNum){
+              
+                verdict.innerText = 'You win';
+            }else{
+                verdict.innerText = 'You lose';
+            }
+        }
+        
+
+    </script>
+</body>
+</html>
