@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>addition</title>
+</head>
+<body>
+    <h1> JS Addition</h1>
+    <input type="text" id="num1"> <br>
+
+    <input type="text" id="num2"><br><br>
+    <button id="addBtn">Addition</button>
+    <button id="clearBtn">Clear</button>
+
+    <p id="result"></p>
+    <script>
+        const num1 = document.getElementById('num1');
+        const num2 = document.getElementById('num2');
+        const addBtn = document.getElementById('addBtn');
+        const result = document.getElementById('result');
+        const clear = document.getElementById('clearBtn');
+
+        function getNummbers(){
+            const number1 = parseFloat(num1.value);
+            const number2 = parseFloat(num2.value);
+            return [number1, number2];
+        }
+        addBtn.onclick = function add(){
+            const [number1, number2] = getNummbers();
+            result.innerText = number1 + number2;
+        }
+
+        clear.onclick = function clearFields(){
+            num1.value = '';
+            num2.value = '';
+            result.innerText = '';
+        }
+       
+    </script>
+</body>
+</html>

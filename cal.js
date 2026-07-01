@@ -6,6 +6,8 @@ const subBtn = document.getElementById('sub');
 const mulBtn = document.getElementById('mul');
 const divBtn = document.getElementById('div');
 const result = document.getElementById('results');
+const clear = document.getElementById('clear');
+
 
 
 // function to get the numbers
@@ -43,7 +45,11 @@ divBtn.onclick = function div(){
     }else{
         const dividend = number1/number2;
         result.innerText = dividend;
-    }
+    }    
+}
 
-    
+clear.onclick = function clearFields(){
+    num1.value = "";
+    num2.value = "";
+    result.innerText = "";
 }
