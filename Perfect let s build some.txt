@@ -1,0 +1,41 @@
+Perfect — let’s build some **strong beginner-level JavaScript project questions** that will help you practice real-world coding skills while keeping things fun and approachable. Each one is framed as a project-style challenge rather than just a theory question, so you’ll learn by *doing*.
+
+---
+
+## 🔰 Beginner JavaScript Project Questions
+
+- **Simple Calculator**  
+  Create a calculator that can add, subtract, multiply, and divide two numbers entered by the user.
+
+- **To-Do List App**  
+  Build a to-do list where users can add tasks, mark them as complete, and delete them.
+
+- **Digital Clock**  
+  Display the current time on a webpage and update it every second.
+
+- **Guess the Number Game**  
+  Generate a random number and let the user guess it, giving hints like “too high” or “too low.”
+
+- **Form Validation**  
+  Create a signup form that checks if the email is valid and the password meets certain rules.
+
+- **Color Picker**  
+  Make a page where clicking a button changes the background color randomly.
+
+- **Stopwatch**  
+  Build a stopwatch with start, stop, and reset buttons.
+
+- **Quiz App**  
+  Show multiple-choice questions and keep track of the user’s score.
+
+- **Weather App (API)**  
+  Fetch weather data from an API and display the temperature for a city entered by the user.
+
+- **Image Slider**  
+  Create a slideshow that automatically changes images every few seconds.
+
+---
+
+These projects are small but powerful — each one teaches you a core concept like DOM manipulation, event handling, working with arrays/objects, or fetching data from APIs.  
+
+👉 If you’d like, I can **pick one project and walk you through step-by-step code** so you can start coding immediately. Would you like me to start with the **Guess the Number Game** or the **To-Do List App**?
