@@ -1,0 +1,101 @@
+================================================================================
+          JAVASCRIPT CLASS-BASED PROJECT CHALLENGES
+================================================================================
+These six real-world project challenges are designed to advance your JavaScript
+skills using ES6 Classes, Object-Oriented Programming (OOP) concepts, Instance 
+Methods, Constructors, Getters/Setters, Encapsulation, and Class Interactions.
+================================================================================
+
+1. Smart Grocery Receipt Generator & Budget Tracker
+--------------------------------------------------------------------------------
+Core Concepts: ES6 Classes, Constructors, Instance Methods, Encapsulation.
+
+Requirements:
+* Create an `Item` class with properties: `name`, `price`, and `category`.
+  - Add an instance method `getFinalPrice()` that returns the price with a 10% 
+    discount if `category` is equal to "vegetable".
+* Create a `ShoppingCart` class with a `maxBudget` property and an internal 
+  array for storing `Item` instances.
+  - Add an `addItem(item)` method to add items to the cart.
+  - Add a `calculateTotal()` method that loops through items using `getFinalPrice()`.
+  - Add a `checkBudgetStatus()` method that compares the calculated total against 
+    `maxBudget` and returns a formatted string stating the total and whether the 
+    user is "Under Budget" or "Over Budget".
+
+
+2. Gym Membership Fitness Tracker
+--------------------------------------------------------------------------------
+Core Concepts: Classes, Methods, Array manipulation inside classes, Boolean logic.
+
+Requirements:
+* Create a `FitnessTracker` class with properties: `userName`, `dailyGoal`, and 
+  a `weeklyCalories` array (initialized empty).
+* Add a method `addDailyCalories(calories)` to log up to 7 days of active burn.
+* Add methods:
+  - `getTotalCalories()`: returns sum of all logged calories.
+  - `getAverageCalories()`: returns average daily calorie burn.
+  - `hasEarnedBonus()`: returns `true` if EVERY logged day meets or exceeds `dailyGoal`.
+* Add a `getWeeklyReport()` method that returns a summary object containing 
+  totalCalories, averageCalories, and earnedBonus.
+
+
+3. Digital E-Commerce Coupon Validator
+--------------------------------------------------------------------------------
+Core Concepts: Static class methods, Object/Map lookup, Method chaining.
+
+Requirements:
+* Create a `Coupon` class with properties: `code`, `discountPercent`, and `minSpend`.
+  - Add a static method `validateCode(coupon, orderTotal)` that verifies if 
+    `orderTotal >= minSpend`.
+* Create a `Checkout` class that initializes with an `orderTotal` and holds an 
+  array or Map of valid `Coupon` instances.
+* Add a method `applyCoupon(codeString)` that:
+  - Searches for a matching coupon by code.
+  - Checks validity using the `Coupon.validateCode` static method.
+  - Deducts the appropriate percentage from `orderTotal` and logs success/failure.
+
+
+4. Simple Classroom Grading System
+--------------------------------------------------------------------------------
+Core Concepts: Class instances, Helper methods, Getters / Setters.
+
+Requirements:
+* Create a `Student` class with properties: `name` and `scores` (array of numbers).
+  - Add a method `addScore(score)` to push new grades.
+  - Add a method `getAverage()` to calculate average score.
+  - Add a getter `letterGrade` that converts the average to standard letter grades 
+    (A for 90+, B for 80-89, C for 70-79, D for 60-69, F for <60).
+* Create a `Gradebook` class containing an array of `Student` instances.
+  - Add methods `addStudent(student)` and `generateReport()` which prints each 
+    student's name, average score, and letter grade.
+
+
+5. Warehouse Inventory Low-Stock Alerter
+--------------------------------------------------------------------------------
+Core Concepts: Array filtering with class methods, Encapsulation, State updates.
+
+Requirements:
+* Create a `Product` class with properties: `name`, `currentStock`, and `reorderLevel`.
+  - Add an instance method `needsRestock()` returning a boolean (`currentStock <= reorderLevel`).
+* Create an `InventoryManager` class containing an array of `Product` instances.
+  - Add a method `addProduct(product)` to populate the inventory.
+  - Add a method `getAlertList()` that filters the products and returns an array of 
+    product names that currently need reordering.
+
+
+6. ATM Banking Machine Simulator
+--------------------------------------------------------------------------------
+Core Concepts: Encapsulation, Class interactions, Transaction processing.
+
+Requirements:
+* Create a `BankAccount` class with properties: `accountHolder`, `pin`, and `balance`.
+  - Add methods `deposit(amount)` and `withdraw(amount)` with validation to prevent 
+    negative balances or overdrawing.
+* Create a `Transaction` class with properties: `type` ("withdraw" or "deposit") 
+  and `amount`.
+* Create an `ATM` class that:
+  - Accepts a `BankAccount` instance.
+  - Authenticates via a `verifyPin(pin)` method.
+  - Accepts a queue/array of `Transaction` instances and processes each sequential 
+    transaction on the account if PIN verification succeeds.
+================================================================================

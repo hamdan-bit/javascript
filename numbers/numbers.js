@@ -1,0 +1,14 @@
+const mynumbers = 50;
+console.log(mynumbers);
+const myfloat = 50.0056666;
+// console.log(myfloat);
+// const mystring1 = "world";
+// console.log(mystring1.length);
+// console.log(mynumbers === myfloat);
+// const mystring ="467";
+// console.log(mystring + 3);
+// console.log(parseInt(mystring) + 3);
+// console.log(Number(mystring) + 3);
+console.log(myfloat.toFixed(2));
+console.log(Number.parseInt(myfloat));
+console.log(Number("Dave"));

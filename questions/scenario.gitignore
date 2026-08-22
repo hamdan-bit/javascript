@@ -1,0 +1,57 @@
+
+## 1. The "E-Commerce Discount" Task
+Concepts: Functions, Numbers, and Operators
+
+The Scenario: You are building a checkout page for a clothing store. The manager wants to offer a "First Purchase" discount.
+The Question: Write a function calculateTotal that takes the originalPrice, a discountAmount, and a salesTax rate. 
+The function must subtract the discount first, then add the tax to the remaining balance.
+
+* Challenge: Ensure the final result is rounded to exactly two decimal places so it looks like real money (e.g., $10.50).
+
+[1] 
+
+## 2. The "Security Gate" Validator
+Concepts: Strings and Conditions
+
+The Scenario: You are creating a registration form. To keep the site secure, passwords must meet specific "strength" criteria.
+The Question: Create a function that checks a user's password string. 
+If the password is shorter than 8 characters, return "Too Weak". 
+If it is longer than 8 characters but does not contain a special character like "!", return "Medium". Otherwise, return "Strong".
+
+* Challenge: Use the .includes() string method to check for the "!" character.
+
+[2] 
+
+## 3. The "Smart Thermostat" Logger
+Concepts: Loops, Numbers, and Conditions
+
+The Scenario: A digital thermostat recorded the temperature every hour for 24 hours. You need to analyze this data.
+The Question: Use a for loop to iterate through numbers 1 to 24 (representing hours). 
+For every hour, if the hour is between 8 and 18 (8 AM to 6 PM), print "Daytime Temp: 72°". 
+For all other hours, print "Nighttime Temp: 65°".
+
+* Challenge: Use the && (AND) operator to define the daytime range.
+
+## 4. The "Gym Rep Counter"
+Concepts: Loops and Operators
+
+The Scenario: A fitness app tracks how many pushups a user does. The user wants to set a goal and see their progress.
+The Question: Write a loop that starts at 1 and goes up to a goal number. For every rep, print "Rep #X complete!". When the loop reaches the halfway point of the goal, print "Halfway there!".
+
+* Challenge: Use the % (remainder) operator or a simple division to find that halfway mark.
+
+## 5. The "Newsletter Name Formatter"
+Concepts: Strings and Functions
+
+The Scenario: Users often type their names into your sign-up form with messy capitalization (e.g., "jOHN" or "mary ").
+The Question: Create a function that takes a name string, removes any accidental spaces at the start or end, and forces the first letter to be uppercase and the rest to be lowercase.
+
+* Challenge: Use .trim(), .toUpperCase(), and .slice() to rebuild the string.
+
+## 6. The "Restaurant Bill Splitter"
+Concepts: Arithmetic Operators and Functions
+
+The Scenario: A group of friends is eating out. They want an easy way to split the bill evenly.
+The Question: Write a function splitBill that takes the totalCost and the numberOfPeople. It should return a string that says: "Each person owes $[amount]".
+
+* Challenge: If the numberOfPeople is 0 or a negative number, return an error message instead of calculating.

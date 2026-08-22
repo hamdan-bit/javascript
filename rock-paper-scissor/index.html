@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rock paper game</title>
+    <link rel="stylesheet" href="./game.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rock Paper Scissor Game</h1>
+        <p>choose your move</p>
+        <button id="rock">Rock</button>
+        <button id="paper">Paper</button>
+        <button id="scissor">Scissor</button>
+        <p id="result"></p>
+    </div>
+    <script>
+        const rock = document.getElementById('rock');
+        const paper = document.getElementById('paper');
+        const scissor = document.getElementById('scissor');
+        const result = document.getElementById('result');
+
+        // computer moves
+        function computerMove(){
+           
+         return Math.floor(Math.random()*3) +1;           
+        }
+        rock.onclick = function(){
+            let mymove  = 1;
+            let computermove = computerMove();
+            if(mymove == computermove){
+                result.innerText = "Its a Tie, The computer choose a Rock";
+            }else if(computermove == 2 ){
+                result.innerText = "You win, The computer choose a Paper";
+            }else{
+                result.innerText = "You lose, The computer choose a Scissor";
+            }
+        }
+
+         paper.onclick = function(){
+            let mymove  = 2;
+            let computermove = computerMove();
+            if(mymove == computermove){
+                result.innerText = "Its a Tie, The computer choose a Paper";
+            }else if(computermove == 1){
+                result.innerText = "You win, The computer choose a Rock";
+            }else{
+                result.innerText = "You lose, The computer choose a Scissor";
+            }
+        }
+
+         scissor.onclick = function(){
+            let mymove  = 3;
+            let computermove = computerMove();
+            if(mymove == computermove){
+                result.innerText = "Its a Tie, The computer choose a Scissor";
+            }else if(computermove == 2){
+                result.innerText = "You win, The computer choose a Paper";
+            }else{
+                result.innerText = "You lose, The computer choose a Rock";
+            }
+        }
+
+    </script>
+</body>
+</html>

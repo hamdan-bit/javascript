@@ -39,3 +39,10 @@ Perfect — let’s build some **strong beginner-level JavaScript project questi
 These projects are small but powerful — each one teaches you a core concept like DOM manipulation, event handling, working with arrays/objects, or fetching data from APIs.  
 
 👉 If you’d like, I can **pick one project and walk you through step-by-step code** so you can start coding immediately. Would you like me to start with the **Guess the Number Game** or the **To-Do List App**?
+💡 Ultra-Simple 
+Starter TasksGreeting Generator
+Ask for a user's name and display "Hello, [Name]!" on the screen.
+Word CounterCount how many characters or words are in a text box.
+Toggle SwitchCreate one button that turns a "Light" (a yellow circle) on and off.
+Simple TimerClick a button to start a 10-second countdown that alerts you when finished.
+Coin FlipperClick a button to randomly show "Heads" or "Tails."

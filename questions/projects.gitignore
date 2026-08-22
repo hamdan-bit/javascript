@@ -1,0 +1,62 @@
+Here are six real-world project challenges designed to combine your knowledge of loops, objects, functions, arrays, conditional statements, and numbers in JavaScript.
+## 1. Smart Grocery Receipt Generator & Budget Tracker
+Build a program that calculates a grocery bill, applies discounts based on categories, and warns the user if they exceed their budget. [1] 
+
+* Core Concepts: Arrays of objects, loops, conditional logic, and number formatting. [2, 3, 4] 
+* Requirements:
+* Create an array of objects representing shopping cart items (each item has a name, price, and category like "vegetable" or "dairy").
+   * Write a function that loops through the cart to calculate the total price.
+   * Apply a conditional statement: if an item is a "vegetable", apply a 10% discount to its price.
+   * Compare the final total against a maxBudget variable. Return a message stating the final total and whether they are "Under Budget" or "Budget Exceeded". [5, 6, 7, 8, 9] 
+
+## 2. Gym Membership Fitness Tracker
+Create a dashboard logic script thatracks a user's daily calorie burn goals over a week and determines if they earned a weekly bonus.
+
+* Core Concepts: Numbers, loops, tracking variables, and arrays. [10, 11, 12] 
+* Requirements:
+* Store a user’s daily active calories burned for 7 days in an array.
+   * Use a loop to calculate the total calories burned and the average daily burn.
+   * Use conditionals to check if the user met their daily goal (e.g., 500 calories) for all 7 days. 
+   * Return an object containing the totalCalories, averageCalories, and a boolean earnedBonus (true if they hit their goal every day).
+
+## 3. Digital E-Commerce Coupon Validator
+Simulate a checkout system that validates promo codes and calculates final order subtotals.
+
+* Core Concepts: Objects for data mapping, conditional statements, and math operations. [13] 
+* Requirements:
+* Create a couponCodes object where the keys are code names (e.g., SAVE20, FREESHIP) and values are discount percentages or rules.
+   * Create a function that takes orderTotal (a number) and enteredCode (a string) as parameters.
+   * Use conditionals to check if the code exists in your object. If it matches SAVE20, subtract 20% from the total. If the total is over $100 and the code is FREESHIP, subtract $0 for shipping; otherwise, add a $5 shipping fee. [14] 
+
+## 4. Simple Classroom Grading System
+Develop a backend simulator for a teacher's portal to process student grades.
+
+* Core Concepts: Nested structures, loops, and numeric conditionals. [15, 16] 
+* Requirements:
+* Create an array of objects, where each object represents a student and contains their name and an array of numeric test scores.
+   * Write a loop to iterate through the students. For each student, use a nested loop or helper function to calculate their average score.
+   * Use a conditional chain (if/else if) to assign a letter grade based on the average (e.g., 90+ is "A", 80-89 is "B", etc.).
+   * Modify each student object to include their new letterGrade property and log the updated list. [17, 18, 19, 20, 21] 
+
+## 5. Warehouse Inventory Low-Stock Alerter
+Simulate a supply chain manager tool that flags products needing immediate restock.
+
+* Core Concepts: Array filtering/looping, object property updates, and conditional logic. [22] 
+* Requirements:
+* Create an inventory array containing product objects (each having a name, currentStock number, and reorderLevel number).
+   * Write a function that loops through the inventory.
+   * Use a conditional statement to check if currentStock is less than or equal to the reorderLevel.
+   * If true, push the product's name into a separate restockAlertList array. Return the final list of items that need ordering. [23] 
+
+## 6. ATM Banking Machine Simulator
+Build a terminal-style ATM function that processes multiple sequential transactions.
+
+* Core Concepts: Numeric state tracking, functions, and control flow. [24] 
+* Requirements:
+* Create a user object with name, pin (number), and balance (number).
+   * Create an array of transaction objects representing a queue of actions, for example: [{type: "withdraw", amount: 50}, {type: "deposit", amount: 200}].
+   * Write a function that loops through the transaction queue.
+   * Use conditionals to process each transaction type. For a withdrawal, ensure the user has enough money (amount <= balance) before subtracting; if they don't, print an insufficient funds error. [25, 26, 27] 
+
+------------------------------
+
